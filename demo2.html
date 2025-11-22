@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch Carousel</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8f8f8;
+  padding: 50px 20px;
+}
+
+h2 { text-align: center; margin-bottom: 30px; }
+
+.carousel-wrapper {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+  /* background-color: #333; */
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+  flex: 0 0 280px;
+  margin-right: 50px;
+  background: #fff;
+  /* border-radius: 10px; */
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.carousel-slide img {
+  width: 100%;
+  display: block;
+}
+
+.carousel-info {
+  padding: 10px 15px;
+  text-align: center;
+}
+
+.carousel-info h3 { margin: 5px 0; font-size: 16px; color: #333; }
+.carousel-info p { margin: 0; font-size: 14px; color: #888; }
+
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: rgba(255,255,255,0.8);
+  border: none;
+  padding: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.carousel-button:hover { background: rgba(255,255,255,1); }
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+@media (max-width: 1024px) { .carousel-slide { flex: 0 0 200px; } }
+@media (max-width: 768px)  { .carousel-slide { flex: 0 0 150px; } }
+@media (max-width: 480px)  { .carousel-slide { flex: 0 0 120px; } }
+</style>
+</head>
+<body>
+
+<h2>Featured Watches</h2>
+
+<div class="carousel-wrapper">
+  <button class="carousel-button prev">&#10094;</button>
+  <div class="carousel-track">
+    <div class="carousel-slide"><img src="images/blowse2.jpeg" alt="Watch 1"><div class="carousel-info"><h3>Classic Silver</h3><p>$199</p></div></div>
+
+    <div class="carousel-slide"><img src="images/watch-02.webp" alt="Watch 2"><div class="carousel-info"><h3>Modern Black</h3><p>$249</p></div></div>
+
+    <div class="carousel-slide"><img src="images/watch-03.webp" alt="Watch 3"><div class="carousel-info"><h3>Elegant Rose</h3><p>$299</p></div></div>
+
+    <div class="carousel-slide"><img src="images/watch-04.webp" alt="Watch 4"><div class="carousel-info"><h3>Sporty Chrono</h3><p>$179</p></div></div>
+
+    <div class="carousel-slide"><img src="images/watch-05.webp" alt="Watch 6"><div class="carousel-info"><h3>Luxury Gold</h3><p>$499</p></div></div>
+    <div class="carousel-slide"><img src="images/blowse2.jpeg" alt="Watch 7"><div class="carousel-info"><h3>Luxury Gold</h3><p>$499</p></div></div>
+    <div class="carousel-slide"><img src="images/watch-03.webp" alt="Watch 8"><div class="carousel-info"><h3>Luxury Gold</h3><p>$499</p></div></div>
+      <div class="carousel-slide"><img src="images/blowse2.jpeg" alt="Watch 7"><div class="carousel-info"><h3>Luxury Gold</h3><p>$499</p></div></div>
+       <div class="carousel-slide"><img src="images/watch-04.webp" alt="Watch 4"><div class="carousel-info"><h3>Sporty Chrono</h3><p>$179</p></div></div>
+  </div>
+  <button class="carousel-button next">&#10095;</button>
+</div>
+
+<script>
+const track = document.querySelector('.carousel-track');
+const slides = Array.from(track.children);
+const nextBtn = document.querySelector('.next');
+const prevBtn = document.querySelector('.prev');
+
+let index = 0;
+let slideWidth = slides[0].offsetWidth + 20; // slide width + gap
+let visibleSlides = Math.floor(document.querySelector('.carousel-wrapper').offsetWidth / slideWidth);
+
+function updateCarousel() {
+  // Limit the index so the last slide aligns with right edge
+  const maxIndex = slides.length - visibleSlides;
+  if (index < 0) index = 0;
+  if (index > maxIndex) index = maxIndex;
+
+  track.style.transform = `translateX(-${slideWidth * index}px)`;
+}
+
+// Buttons
+nextBtn.addEventListener('click', () => {
+  index++;
+  updateCarousel();
+});
+
+prevBtn.addEventListener('click', () => {
+  index--;
+  updateCarousel();
+});
+
+// Update on resize
+window.addEventListener('resize', () => {
+  slideWidth = slides[0].offsetWidth + 20;
+  visibleSlides = Math.floor(document.querySelector('.carousel-wrapper').offsetWidth / slideWidth);
+  updateCarousel();
+});
+</script>
+
+</body>
+</html>

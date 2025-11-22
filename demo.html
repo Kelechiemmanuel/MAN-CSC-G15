@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .thumbnail-row {
+    height: 500px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: transform 0.3s ease;
+}
+
+.thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px
+}
+
+.thumbnail-row::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0);
+    transition: background 0.5s ease;
+    z-index: 1;
+}
+
+.thumbnail-row:hover::after {
+    background: rgba(0, 0, 0, 0.4);
+    transform: translateY(-5px);
+}
+
+.thumbnail-row:hover .thumbnail {
+    transform: translateY(-5px);
+}
+
+.thumbnail-row:hover {
+    transform: translateY(-5px);
+}
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.image-container:hover img {
+    transform: scale(1.15);
+}
+
+.image-container:hover {
+    transform: translateY(-5px);
+}
+.image-text {
+    position: absolute;
+    bottom: 50%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+    opacity: 0;
+    z-index: 2;
+    transition: opacity 0.5s ease;
+}
+
+.image-text button {
+    padding: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 2px;
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+
+}
+
+.image-text:hover button {
+    background-color: rgb(39, 98, 150);
+    opacity: 1;
+}
+
+.image-text a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.image-container:hover .image-text {
+    opacity: 1;
+}
+
+.thumbnail-row:hover .image-text {
+    opacity: 1;
+}
+    </style>
+</head>
+<body>
+               <div class="video-preview">
+
+                <div class="thumbnail-row" data-name="UGO AKWETE DRESS" data-price="60000"
+                    data-image="images/55648a2d-d351-4632-9218-5c2dcbd7ad21.jpeg" data-desc="Perfect match for you."
+                    data-des="Elegant long dress perfect for any occasion." onclick="openProduct(this)">
+                    <img class="thumbnail" src="images/blowse2.jpeg" alt="">
+                    <div class="image-text">
+                        <button class="add-to-cart">🛒</button>
+                    </div>
+                </div>
+
+                <div class="video-info-grid">
+                    <div class="video-info">
+                        <p class="video-title">
+                            UGO AKWETE DRESS
+                        </p>
+                        <p class="video-author">
+                            ₦60,000.00
+                        </p>
+                    </div>
+                </div>
+            </div>
+</body>
+</html>

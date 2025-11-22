@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/slide.css">
+<link rel="stylesheet" href="css/ice.css">
+<link rel="stylesheet" href="css/footer.css">
+
+<title>SweetMotion watches</title>
+</head>
+
+<body>
+<div class="marquee">
+    <div class="marquee-content">
+        Welcome to LuxTime — Where Every Second Shines ✨ | Premium Watches | Elegant Designs | Timeless Luxury
+    </div>
+</div>
+<header class="navigation-bar">
+    <nav class="nav-container">
+        <div class="img-container">
+            <img src="images/logo.png" alt="" class="img-logo">
+        </div>
+        <ul class="nav-items">
+            <li class="nav-list">
+                <a href="#" class="nav-link">Home</a>
+            </li>
+            <li class="nav-list">
+                <a href="#" class="nav-link">Events</a>
+            </li>
+            <li class="nav-list">
+                <a href="#" class="nav-link">Products</a>
+            </li>
+            <li class="nav-list">
+                <a href="#" class="nav-link">Boards</a>
+            </li>
+            <li class="nav-list">
+                <a href="#" class="nav-link">Contacts</a>
+            </li>
+            <li class="nav-list">
+                <a href="#" class="nav-link">DOM</a>
+            </li>
+        </ul>
+
+        <div class="cart-icon" onclick="openSlide()">🛒
+            <span class="cart-count" id="cart-count">0</span>
+        </div>
+
+        <div class="hamburger-container" onclick="openNav()">
+            <p class="hamburger">&#9776;</p>
+        </div>
+    </nav>
+</header>
+
+<div class="slide-container" id="myNav">
+    <button class="closebtn" onclick="closeNav()">&times;</button>
+
+    <ul class="slide-menu-container">
+        <li class="nav-list">
+            <a href="#" class="nav-link">Home</a>
+        </li>
+        <li class="nav-list">
+            <a href="#" class="nav-link">Events</a>
+        </li>
+        <li class="nav-list">
+            <a href="#" class="nav-link">Products</a>
+        </li>
+        <li class="nav-list">
+            <a href="#" class="nav-link">Boards</a>
+        </li>
+        <li class="nav-list">
+            <a href="#" class="nav-link">Contacts</a>
+        </li>
+        <li class="nav-list">
+            <a href="#" class="nav-link">DOM</a>
+        </li>
+    </ul>
+</div>
+
+<div class="home-container">
+    <video autoplay loop muted playsinline class="bg-video">
+        <source src="images/video-02.mp4" type="video/mp4">
+    </video>
+
+    <div class="arrow-container">
+        <h1>LET YOUR STAR SHINE</h1>
+        <p>Shop the iced out transporter collection below with over 30 variations to choose from</p>
+    </div>
+</div>
+
+<section class="main-body">
+    <div class="container">
+        <div class="image-container">
+            <img src="images/watch-03.webp" alt="">
+            <div class="image-text-base">
+                <a href="native.html">SHOP FOR THE GODDESS COLLECTION</a>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image-container">
+            <img src="images/brand01.webp" alt="">
+            <div class="image-text-base">
+                <a href="native.html">SHOP FOR THE ICE-OUT COLLECTION</a>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="image-container">
+            <img src="images/watch-04.webp" alt="">
+            <div class="image-text-base">
+                <a href="native.html">SHOP FOR THE SMARTWATCHES</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="collection-container">
+    <h1>EXPLORE OUR COLLECTIONS</h1>
+</section>
+
+<section class="video-grid">
+    <div class="video-preview">
+        <div class="thumbnail-row" data-name="Iced diamond bezel transporter - plain straps" data-price="404800"
+            data-discount="650600" data-image="images/diamond-01.webp" data-desc="Perfect match for you."
+            data-des="Elegant watch, perfect for any occasion." onclick="openProduct(this)">
+            <img class="thumbnail" src="images/diamond-01.webp" alt="">
+            <div class="image-text">
+                <button class="add-to-cart">
+                    <img src="images/diamondback-01.webp" alt="">
+                </button>
+            </div>
+        </div>
+        <div class="video-info-grid">
+            <div class="video-info">
+                <p class="video-title">
+                   Iced diamond bezel transporter - plain straps
+                </p>
+                <label class="video-author">
+                    ₦507,500
+                </label>
+                <del class="discount">
+                    ₦850,600
+                </del>
+            </div>
+        </div>
+    </div>
+    <div class="video-preview">
+        <div class="thumbnail-row" data-name="Iced transporter - Big diamond bezel - rubber strap" data-price="507500"
+            data-discount="850600" data-image="images/diamond-02.webp" data-desc="Perfect match for you."
+            data-des="Elegant watch, perfect for any occasion." onclick="openProduct(this)">
+            <img class="thumbnail" src="images/diamond-02.webp" alt="">
+            <div class="image-text">
+                <button class="add-to-cart">
+                    <img src="images/diamondback-02.webp" alt="">
+                </button>
+            </div>
+        </div>
+        <div class="video-info-grid">
+            <div class="video-info">
+                <p class="video-title">
+                   Iced transporter - Big diamond bezel - rubber strap
+                </p>
+                <label class="video-author">
+                    ₦507,500
+                </label>
+                <del class="discount">
+                    ₦850,600
+                </del>
+            </div>
+        </div>
+    </div>
+    <div class="video-preview">
+        <div class="thumbnail-row" data-name="Iced transporter - Big diamond bezel - rubber strap" data-price="1850600"
+            data-discount="2850600" data-image="images/diamond-003.webp" data-desc="Perfect match for you."
+            data-des="Elegant watch, perfect for any occasion." onclick="openProduct(this)">
+            <img class="thumbnail" src="images/diamond-003.webp" alt="">
+            <div class="image-text">
+                <button class="add-to-cart">
+                    <img src="images/diamondback-03.webp" alt="">
+                </button>
+            </div>
+        </div>
+        <div class="video-info-grid">
+            <div class="video-info">
+                <p class="video-title">
+                 Iced transporter - Big diamond bezel - rubber strap
+                </p>
+                <label class="video-author">
+                    ₦1,850,600
+                </label>
+                <del class="discount">
+                    ₦2,850,600
+                </del>
+            </div>
+        </div>
+    </div>
+    <div class="video-preview">
+        <div class="thumbnail-row" data-name="Iced transporter - small diamond bezel - rubber strap" data-price="750600"
+            data-discount="1850600" data-image="images/diamondba-04.webp" data-desc="Perfect match for you."
+            data-des="Elegant watch, perfect for any occasion." onclick="openProduct(this)">
+            <img class="thumbnail" src="images/diamondba-04.webp" alt="">
+            <div class="image-text">
+                <button class="add-to-cart">
+                    <img src="images/diamond-04.webp" alt="">
+                </button>
+            </div>
+        </div>
+        <div class="video-info-grid">
+            <div class="video-info">
+                <p class="video-title">
+                  Iced transporter - small diamond bezel - rubber strap
+                </p>
+                <label class="video-author">
+                    ₦750,600
+                </label>
+                <del class="discount">
+                    ₦1,850,600
+                </del>
+            </div>
+        </div>
+    </div>
+    <div class="video-preview">
+        <div class="thumbnail-row" data-name="Fully iced out diamond transporter" data-price="1750600"
+            data-discount="2850600" data-image="images/diamond5.jpg" data-desc="Perfect match for you."
+            data-des="Elegant watch, perfect for any occasion." onclick="openProduct(this)">
+            <img class="thumbnail" src="images/diamond5.jpg" alt="">
+            <div class="image-text">
+                <button class="add-to-cart">
+                    <img src="images/diamondback5.webp" alt="">
+                </button>
+            </div>
+        </div>
+        <div class="video-info-grid">
+            <div class="video-info">
+                <p class="video-title">
+                 Fully iced out diamond transporter
+                </p>
+                <label class="video-author">
+                    ₦1,750,600
+                </label>
+                <del class="discount">
+                    ₦2,850,600
+                </del>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="product-page">
+    <section class="product-detail" id="product-detail">
+        <button class="back-btn" onclick="backToList()">← Back to Shop</button>
+        <div class="detail-container" id="detail-container"></div>
+    </section>
+
+
+    <div class="checkout-slide" id="checkoutSlide">
+        <div class="close-slide" onclick="closeSlide()">✖ Close</div>
+        <h2>Checkout</h2>
+        <div id="cart-items"></div>
+        <div class="total">Total: ₦<span id="cart-total">0</span></div>
+        <form id="checkoutForm" onsubmit="submitCheckout(event)">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="address" placeholder="Delivery Address" required>
+            <select id="payment" required>
+                <option value="">Payment Method</option>
+                <option value="card">Card</option>
+                <option value="transfer">Bank Transfer</option>
+                <option value="cod">Cash on Delivery</option>
+            </select>
+            <button type="submit">Place Order</button>
+        </form>
+    </div>
+</section>
+
+<!-- <div class="marquee">
+    <div class="marquee-content">
+        Welcome to LuxTime — Where Every Second Shines ✨ | Premium Watches | Elegant Designs | Timeless Luxury
+    </div>
+</div> -->
+
+
+
+<section class="footer-container">
+    <div class="footer">
+        <img class="img-logo" src="images/logo.png" alt="">
+    </div>
+
+    <div class="footer">
+        <h4>GET IN TOUCH</h1>
+            <p>
+                Hours: Mon-Fri 9:00am - 5:00pm
+            </p>
+            <p>
+                Phone: (303) 219-4707
+            </p>
+            <p>
+                Email: Contact Us
+            </p>
+    </div>
+
+    <div class="footer">
+        <h4>QUICK LINKS</h1>
+            <li class="footer-list">
+                <a class="footer-link" href="#">home</a>
+            </li>
+            <li class="footer-list">
+                <a class="footer-link" href="#">home</a>
+            </li>
+            <li class="footer-list">
+                <a class="footer-link" href="#">home</a>
+            </li>
+    </div>
+
+    <div class="footer">
+        <h4>ELEVATE YOUR EMAIL</h1>
+            <p>
+                For happy hour sales, new products and <br> behind the scenes access.
+            </p>
+            <form action="">
+                <input class="subcribe" type="text" name="" id="" placeholder="Enter Email">
+                <input class="subcribe-btn" type="submit" value="Send">
+            </form>
+    </div>
+</section>
+
+
+
+
+<script src="js/slide.js"></script>
+<script src="js/pages.js"></script>
+
+</body>
+
+</html>
